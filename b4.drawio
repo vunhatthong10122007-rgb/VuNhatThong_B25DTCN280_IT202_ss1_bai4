@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="w29HzvpOBy5jdEza_CQg">
+    <mxGraphModel dx="736" dy="434" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-7" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="0WmZWOmaAkq0woVwmLNB-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Student" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Address" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="name" vertex="1">
+          <mxGeometry height="60" width="90" x="80" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="id" vertex="1">
+          <mxGeometry height="60" width="90" x="245" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-5" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-3" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="290" as="sourcePoint" />
+            <mxPoint x="230" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-6" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-4" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="0WmZWOmaAkq0woVwmLNB-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="310" as="sourcePoint" />
+            <mxPoint x="320" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="số nhà" vertex="1">
+          <mxGeometry height="50" width="80" x="440" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="tỉnh" vertex="1">
+          <mxGeometry height="50" width="80" x="760" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="phường" vertex="1">
+          <mxGeometry height="50" width="80" x="550" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="huyện" vertex="1">
+          <mxGeometry height="50" width="80" x="660" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;rounded=0;" value="id" vertex="1">
+          <mxGeometry height="60" width="95" x="492.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-19" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-8" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="320" as="sourcePoint" />
+            <mxPoint x="540" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-20" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-11" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="0WmZWOmaAkq0woVwmLNB-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="340" as="sourcePoint" />
+            <mxPoint x="600" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-21" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-13" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="0WmZWOmaAkq0woVwmLNB-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="310" as="sourcePoint" />
+            <mxPoint x="490" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-22" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-10" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="0WmZWOmaAkq0woVwmLNB-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="310" as="sourcePoint" />
+            <mxPoint x="490" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-23" edge="1" parent="1" source="0WmZWOmaAkq0woVwmLNB-2" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="0WmZWOmaAkq0woVwmLNB-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="310" as="sourcePoint" />
+            <mxPoint x="490" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0WmZWOmaAkq0woVwmLNB-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;p class=&quot;15&quot; style=&quot;margin-left:36.0000pt;text-indent:-18.0000pt;mso-list:l0 level1 lfo1;&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Calibri;&quot;&gt;&lt;font style=&quot;&quot;&gt;Cách 1: Coi địa chỉ là một thuộc tính lớn, nhưng bên trong chia nhỏ thành các thuộc tính con (Số nhà, Phường, Quận, Tỉnh) gắn trực tiếp vào STUDENTS.&lt;/font&gt;&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;mso-spacerun:&#39;yes&#39;;font-family:Calibri;mso-fareast-font-family:&#39;Yu Mincho&#39;;&amp;lt;br/&amp;gt;mso-bidi-font-family:&#39;Times New Roman&#39;;font-size:14.0000pt;&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p class=&quot;15&quot; style=&quot;margin-left:36.0000pt;text-indent:-18.0000pt;mso-list:l0 level1 lfo1;&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Calibri;&quot;&gt;&lt;font style=&quot;&quot;&gt;-&amp;gt;Cách 1: dễ dàng vẽ nhưng khi ứng dụng phải nhập đúng hoàn toàn mới có thể tra ra được&lt;/font&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p class=&quot;15&quot; style=&quot;margin-left:36.0000pt;text-indent:-18.0000pt;mso-list:l0 level1 lfo1;&quot;&gt;&lt;font&gt;&lt;/font&gt;&lt;/p&gt;&lt;p class=&quot;15&quot; style=&quot;margin-left:36.0000pt;text-indent:-18.0000pt;mso-list:l0 level1 lfo1;&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Calibri;&quot;&gt;Cách 2: Tách ADDRESS hẳn ra thành một Thực thể riêng (Hình chữ nhật) và nối với thực thể STUDENTS.&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;mso-spacerun:&#39;yes&#39;;font-family:Calibri;mso-fareast-font-family:&#39;Yu Mincho&#39;;&amp;lt;br/&amp;gt;mso-bidi-font-family:&#39;Times New Roman&#39;;font-size:14.0000pt;&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;p class=&quot;15&quot; style=&quot;margin-left:36.0000pt;text-indent:-18.0000pt;mso-list:l0 level1 lfo1;&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Calibri;&quot;&gt;-&amp;gt;Cách 2: vẽ chi tiết hơn nhưng có id nên khu tìm có thể chọn thay ì phải gõ đúng&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="270" width="380" x="260" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
